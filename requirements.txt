@@ -1,0 +1,12 @@
+Pillow>=10.0.0  # also provides WebP/PNG compression via libwebp
+numpy>=1.24.0
+rembg[cpu]>=2.0.0
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.40.0
+einops>=0.7.0  # required by BiRefNet's custom modeling code
+kornia>=0.7.0  # required by BiRefNet's custom modeling code
+timm>=0.9.0  # required by BiRefNet's custom modeling code
+python-dotenv>=1.0.0
+openai>=1.0.0  # OpenAI-compatible client, used to call OpenRouter
+streamlit>=1.45.0

@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+.env
+
+data/
+
+# Real e-commerce product photo used for local testing -- not ours to
+# publish (see README for how to add your own test images instead).
+images/
+
+.claude/
