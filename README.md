@@ -21,8 +21,6 @@ composited onto an AI-generated beach scene -- no real photo needed for this dem
 
 ![A shirt composited onto an AI-generated beach background](docs/example-composite.webp)
 
-A version using a real photo (background removed from an actual person, then
-composited the same way) is also in `docs/example-composite-real-photo.webp` --
 
 ## How it works, step by step
 
