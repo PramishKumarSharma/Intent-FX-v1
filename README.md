@@ -23,8 +23,6 @@ composited onto an AI-generated beach scene -- no real photo needed for this dem
 
 A version using a real photo (background removed from an actual person, then
 composited the same way) is also in `docs/example-composite-real-photo.webp` --
-original photo by [Srijit Mudi on Pexels](https://www.pexels.com/photo/34928792/),
-used under the free [Pexels License](https://www.pexels.com/license/).
 
 ## How it works, step by step
 
